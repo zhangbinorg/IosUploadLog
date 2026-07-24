@@ -1,0 +1,5 @@
+已更新 TargetAttributes 手动签名 target=1
+已更新签名配置：com.ryotq.ufxmv.ijxq(2)；手动签名 target=1；项目级清理=0；xcconfig=0
+手动签名校验通过：
+target=RecordingAudio config=Debug bundleId=com.ryotq.ufxmv.ijxq profileUuid=7d2e7f1e-f43f-4b63-aef0-74fd030a926a profileName=appstore-com.ryotq.ufxmv.ijxq-20260724012936788 team=6V4G4X6GAU identity=Apple Distribution: Joby Low-Altitude Economy Fintech (Hong Kong) Limited (6V4G4X6GAU)
+target=RecordingAudio config=Release bundleId=com.ryotq.ufxmv.ijxq profileUuid=7d2e7f1e-f43f-4b63-aef0-74fd030a926a profileName=appstore-com.ryotq.ufxmv.ijxq-20260724012936788 team=6V4G4X6GAU identity=Apple Distribution: Joby Low-Altitude Economy Fintech (Hong Kong) Limited (6V4G4X6GAU)
